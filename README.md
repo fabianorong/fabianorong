@@ -26,6 +26,7 @@ I'm a front-end developer moving into full stack. I work with React and TypeScri
       <a href="https://cflol.com.br/">Live site</a>
     </td>
     <td width="33%" valign="top">
+      <a href="https://fabianorong.vercel.app/"><img src="assets/portfolio.png" alt="Portfolio home page: photo, intro and contact buttons" /></a><br>
       <h3><a href="https://fabianorong.vercel.app/">Portfolio</a></h3>
       My personal site.<br><br>
       <b>Stack:</b> Next.js, TypeScript<br>
