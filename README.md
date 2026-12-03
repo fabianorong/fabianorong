@@ -3,22 +3,22 @@
   <img src="assets/duel-bio-light.svg" width="100%" alt="Hi, I’m Fabiano Rong. Based in Florianópolis, Brazil. Developer. Experimenter. Builder. I build, break, and rebuild things. The introduction stays still for three seconds. Then two stick figures jump on the words, break them, and duel on the ground while a panda watches. A giant blade shatters a wall of grass blocks and the page rebuilds.">
 </picture>
 
-Sou dev front-end em transição pra full stack júnior. Trabalho com React e TypeScript e estou estudando C#/.NET pra fechar o lado do back-end. Moro em Florianópolis, SC.
+I'm a front-end developer moving into full stack. I work with React and TypeScript and I'm learning C#/.NET to cover the back-end side. Based in Florianópolis, Brazil.
 
-## Projetos
+## Projects
 
-- **[WebLol](https://bsanoli.github.io/WebLol/)** · Painel de análise de League of Legends (estatísticas do Worlds, planejador de comps e draft, mapa tático). A ideia foi do Bruno ([bsanoli](https://github.com/bsanoli)) e eu construí o site. [Código](https://github.com/bsanoli/WebLol)
-- **[CFLOL](https://cflol.com.br/)** · Site do campeonato de League of Legends de Foz do Iguaçu. A ideia foi do Marcos ([Anshiros](https://github.com/Anshiros)) e eu faço o front-end.
-- **[Portfólio](https://fabianorong.vercel.app/)** · Next.js e TypeScript. [Código](https://github.com/fabianorong/portfolio_v2)
+- **[WebLol](https://bsanoli.github.io/WebLol/)** · League of Legends analysis dashboard (Worlds stats, comp and draft planner, tactical map). The idea came from Bruno ([bsanoli](https://github.com/bsanoli)) and I built the site. [Code](https://github.com/bsanoli/WebLol)
+- **[CFLOL](https://cflol.com.br/)** · Website for the Foz do Iguaçu League of Legends championship. The idea came from Marcos ([Anshiros](https://github.com/Anshiros)) and I build the front-end.
+- **[Portfolio](https://fabianorong.vercel.app/)** · Next.js and TypeScript. [Code](https://github.com/fabianorong/portfolio_v2)
 
 ## Stack
 
-React · TypeScript · JavaScript · Next.js · Tailwind CSS · Node.js · C#/.NET (estudando) · Vitest · Playwright · Git
+React · TypeScript · JavaScript · Next.js · Tailwind CSS · Node.js · C#/.NET (learning) · Vitest · Playwright · Git
 
-## Formação
+## Education
 
-Engenharia de Alimentos na UFSC e pós em Engenharia de Software na PUC Minas.
+Food Engineering at UFSC and postgraduate studies in Software Engineering at PUC Minas.
 
-## Fala comigo
+## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/fabianorong/) · [Portfólio](https://fabianorong.vercel.app/) · fabianorong@gmail.com
+[LinkedIn](https://www.linkedin.com/in/fabianorong/) · [Portfolio](https://fabianorong.vercel.app/) · fabianorong@gmail.com
