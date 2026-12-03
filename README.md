@@ -3,17 +3,22 @@
   <img src="assets/duel-bio-light.svg" width="100%" alt="Hi, I’m Fabiano Rong. Based in Florianópolis, Brazil. Developer. Experimenter. Builder. I build, break, and rebuild things. The introduction stays still for three seconds. Then two stick figures jump on the words, break them, and duel on the ground while a panda watches. A giant blade shatters a wall of grass blocks and the page rebuilds.">
 </picture>
 
-## Selected projects
+Sou dev front-end em transição pra full stack júnior. Trabalho com React e TypeScript e estou estudando C#/.NET pra fechar o lado do back-end. Moro em Florianópolis, SC.
 
-- **[CFLOL](https://cflol.com.br/)** · Tournament site for Foz’s League of Legends championship, with schedules, results, and player stats.
-- **[WebLol](https://github.com/bsanoli/WebLol)** · I contribute to a League of Legends workspace with match statistics, draft planning, and a tactical map.
+## Projetos
 
-## Tools I use
+- **[WebLol](https://bsanoli.github.io/WebLol/)** · Painel de análise de League of Legends (estatísticas do Worlds, planejador de comps e draft, mapa tático). A ideia foi do Bruno ([bsanoli](https://github.com/bsanoli)) e eu construí o site. [Código](https://github.com/bsanoli/WebLol)
+- **[CFLOL](https://cflol.com.br/)** · Site do campeonato de League of Legends de Foz do Iguaçu. A ideia foi do Marcos ([Anshiros](https://github.com/Anshiros)) e eu faço o front-end.
+- **[Portfólio](https://fabianorong.vercel.app/)** · Next.js e TypeScript. [Código](https://github.com/fabianorong/portfolio_v2)
 
-TypeScript · JavaScript · React · Node.js · Tailwind CSS · PostgreSQL · MySQL · Python · Figma · GitHub
+## Stack
 
-## Education
+React · TypeScript · JavaScript · Next.js · Tailwind CSS · Node.js · C#/.NET (estudando) · Vitest · Playwright · Git
 
-Food Engineering at UFSC and postgraduate studies in Software Engineering at PUC Minas.
+## Formação
 
-[Portfolio](https://fabianorong.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/fabianorong/)
+Engenharia de Alimentos na UFSC e pós em Engenharia de Software na PUC Minas.
+
+## Fala comigo
+
+[LinkedIn](https://www.linkedin.com/in/fabianorong/) · [Portfólio](https://fabianorong.vercel.app/) · fabianorong@gmail.com
