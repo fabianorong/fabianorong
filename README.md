@@ -7,11 +7,35 @@ I'm a front-end developer moving into full stack. I work with React and TypeScri
 
 ## Projects
 
-- **[WebLol](https://bsanoli.github.io/WebLol/)** · League of Legends analysis dashboard (Worlds stats, comp and draft planner, tactical map). The idea came from Bruno ([bsanoli](https://github.com/bsanoli)) and I built the site. [Code](https://github.com/bsanoli/WebLol)
-- **[CFLOL](https://cflol.com.br/)** · Website for the Foz do Iguaçu League of Legends championship. The idea came from Marcos ([Anshiros](https://github.com/Anshiros)) and I build the front-end.
-- **[Portfolio](https://fabianorong.vercel.app/)** · Next.js and TypeScript. [Code](https://github.com/fabianorong/portfolio_v2)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://bsanoli.github.io/WebLol/">WebLol</a></h3>
+      League of Legends analysis dashboard: Worlds stats, comp and draft planner, tactical map.<br><br>
+      <b>Stack:</b> React, TypeScript, Tailwind CSS<br>
+      <b>Credit:</b> idea by Bruno (<a href="https://github.com/bsanoli">bsanoli</a>). I built the site.<br>
+      <a href="https://github.com/bsanoli/WebLol">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://cflol.com.br/">CFLOL</a></h3>
+      Website for the Foz do Iguaçu League of Legends championship.<br><br>
+      <b>Stack:</b> front-end<br>
+      <b>Credit:</b> idea by Marcos (<a href="https://github.com/Anshiros">Anshiros</a>). I build the front-end.<br>
+      <a href="https://cflol.com.br/">Live site</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://fabianorong.vercel.app/">Portfolio</a></h3>
+      My personal site.<br><br>
+      <b>Stack:</b> Next.js, TypeScript<br>
+      <br>
+      <a href="https://github.com/fabianorong/portfolio_v2">Code</a>
+    </td>
+  </tr>
+</table>
 
 ## Stack
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,nodejs,cs,dotnet,git&perline=9" alt="React, TypeScript, JavaScript, Next.js, Tailwind CSS, Node.js, C#, .NET, Git" />
 
 React · TypeScript · JavaScript · Next.js · Tailwind CSS · Node.js · C#/.NET (learning) · Vitest · Playwright · Git
 
