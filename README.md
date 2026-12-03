@@ -10,6 +10,7 @@ I'm a front-end developer moving into full stack. I work with React and TypeScri
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://bsanoli.github.io/WebLol/"><img src="assets/weblol.png" alt="WebLol Worlds 2026 page: tournament summary and champion draft priority list" /></a><br>
       <h3><a href="https://bsanoli.github.io/WebLol/">WebLol</a></h3>
       League of Legends analysis dashboard: Worlds stats, comp and draft planner, tactical map.<br><br>
       <b>Stack:</b> React, TypeScript, Tailwind CSS<br>
@@ -17,6 +18,7 @@ I'm a front-end developer moving into full stack. I work with React and TypeScri
       <a href="https://github.com/bsanoli/WebLol">Code</a>
     </td>
     <td width="33%" valign="top">
+      <a href="https://cflol.com.br/"><img src="assets/cflol.png" alt="CFLOL home page: next match countdown, schedule and standings" /></a><br>
       <h3><a href="https://cflol.com.br/">CFLOL</a></h3>
       Website for the Foz do Iguaçu League of Legends championship.<br><br>
       <b>Stack:</b> front-end<br>
